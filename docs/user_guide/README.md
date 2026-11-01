@@ -8,15 +8,17 @@ This guide is for BAs, product owners, students, researchers and stakeholders tr
 
 ## Begin here
 
-Start with **Guide 1**. The editable Word set separates everyday BA work from optional beta testing. You do not need to read all three documents before starting.
+Start with **Guide 1**. Matching PDF and editable Word editions separate everyday BA work from optional beta testing. You do not need to read all three documents before starting.
 
-| Document | Use it for | Length |
-|---|---|---|
-| **[1 Getting Started](BA-Mate-01-Getting-Started-v1.0.5.docx)** | Install the skill, try your first conversation, save and resume | 4 pages |
-| **[2 Workflow and Prompts](BA-Mate-02-Everyday-Workflow-v1.0.5.docx)** | Choose a mode, copy a prompt, follow a fictional example, review, approve and handle change | 5 pages |
-| **[3 Testing and Feedback](BA-Mate-03-Testing-and-Feedback-v1.0.5.docx)** | Optional fictional tests, a run record, participant ratings, written feedback and separate reviewer notes | 6 pages |
+| Word document | PDF edition | Use it for | Length |
+|---|---|---|---|
+| **[1 Getting Started](BA-Mate-01-Getting-Started-v1.0.5.docx)** | [PDF](BA-Mate-01-Getting-Started-v1.0.5.pdf) | Install the skill, try your first conversation, save and resume | 4 pages |
+| **[2 Workflow and Prompts](BA-Mate-02-Everyday-Workflow-v1.0.5.docx)** | [PDF](BA-Mate-02-Everyday-Workflow-v1.0.5.pdf) | Choose a mode, copy a prompt, follow a fictional example, review, approve and handle change | 5 pages |
+| **[3 Testing and Feedback](BA-Mate-03-Testing-and-Feedback-v1.0.5.docx)** | [PDF](BA-Mate-03-Testing-and-Feedback-v1.0.5.pdf) | Optional fictional tests, a run record, participant ratings, written feedback and separate reviewer notes | 6 pages |
 
 The feedback pack has labelled rating checkboxes, editable Word answer areas and ruled writing space. You may complete it digitally or print the relevant pages.
+
+Use PDF for sharing, reading and printing. Its feedback pages preserve the printed checkboxes and writing space; use the Word edition for editable answer controls. All 15 PDF pages were visually checked on 28 October 2026, with links, section bookmarks and page numbering retained. The Word originals are unchanged.
 
 The set uses the supplied BA Mate logo, the application's **Google Sans Flex** font, embedded diagrams, native headings and page numbers. The font is embedded; licensed font files are also in [fonts](fonts/README.md) for viewers that do not honour embedded fonts. The previous long Word edition is superseded by this set.
 

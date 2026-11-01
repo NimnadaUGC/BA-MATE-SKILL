@@ -16,5 +16,4 @@ private/
 # Office temporary owner and lock files
 ~$*
 
-# Superseded long manual retained only in local backups
-docs/user_guide/BA-Mate-User-Guide-v1.0.5.docx
+# Superseded manuals are retained under docs/history; release tooling excludes them.

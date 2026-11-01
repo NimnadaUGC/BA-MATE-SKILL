@@ -1,6 +1,10 @@
-# Publishing the focused Word guides
+# Publishing the focused Word and PDF guides
 
 The distribution set contains three documents, in reading order: Getting Started (4 pages), Workflow and Prompts (5 pages), and optional Testing and Feedback (6 pages). Ordinary users begin with Guide 1; the feedback forms are not part of their BA project ledger.
+
+Each document has matching DOCX and PDF editions beside this file. The PDFs were converted from the current Word originals on 28 October 2026; all 15 pages were visually inspected, their 4/5/6 page counts and page numbering checked, and every Word hyperlink retained. The Word files remained byte-for-byte unchanged. Section bookmarks are included in the PDFs.
+
+PDFs are reading and print editions. The feedback pack's printed checkboxes and writing space remain visible; Word content controls do not become interactive PDF form fields. Use DOCX for editable controls. Regenerate and inspect the PDF after any Word revision so both editions stay aligned.
 
 ## Sources
 

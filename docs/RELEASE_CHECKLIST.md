@@ -29,3 +29,7 @@ Local v1.0.5 beta preparation may be completed while these circulation/host item
 - Preserve initial failures and blocked repeat attempts; do not upgrade a claim merely because guidance was edited.
 - Update all package versions together; keep F4-draft.1 and record schema 1 unchanged.
 - Broad runtime support remains withheld until the full applicable host qualification passes.
+
+## Workspace organisation check 28 October 2026
+
+The superseded long manual is retained under docs/history/user-guides and excluded by release tooling. A new local 1.0.5 build is under dist/reorganised-2026-10-28/1.0.5; earlier distribution archives remain unchanged. Package tests exercise the exclusion. The canonical skill/framework/schema versions and recorded host observations are unchanged; this is not a new runtime-qualification result or a publication.

@@ -80,6 +80,7 @@ class PackageTests(unittest.TestCase):
                 with zipfile.ZipFile(path) as archive:
                     names = archive.namelist()
                 self.assertFalse(any('/ba-mate-workspace/' in n or '/.git/' in n or '/__pycache__/' in n for n in names))
+                self.assertFalse(any('/docs/history/' in n or 'User-Guide-Long-' in n or 'User-Guide-Old-' in n for n in names))
 
     def test_nested_private_files_do_not_enter_public_copy(self):
         with tempfile.TemporaryDirectory() as tmp:

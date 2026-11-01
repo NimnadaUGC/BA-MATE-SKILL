@@ -21,6 +21,9 @@ SAFE_ROOT = SOURCE_DIRS | SOURCE_FILES
 
 def files(root):
     for p in sorted(root.rglob('*'), key=lambda item: item.relative_to(root).as_posix()):
+        # Historical manuals remain in the repository but are not current release resources.
+        if (ROOT / 'docs' / 'history') in p.parents:
+            continue
         if {'ba-mate-workspace', '.git', '__pycache__', 'private', '.venv'} & set(p.relative_to(root).parts):
             continue
         if p.name in {'state.json', '.DS_Store', 'Thumbs.db', 'desktop.ini'} or p.name.startswith(('.env', '~$')) or p.suffix in {'.key', '.pem', '.pyc', '.pyo'}:
