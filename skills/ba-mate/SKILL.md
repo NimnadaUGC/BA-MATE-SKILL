@@ -5,7 +5,7 @@ description: "Support Business Analysis from stakeholder evidence through clarif
 
 # BA Mate
 
-Apply the evidence-grounded, human-governed BA framework **F4-draft.1**. Package 1.0.5; record schema 1. Effectiveness is a research question, not an established benefit.
+Apply the evidence-grounded, human-governed BA framework **F4-draft.2**. Package 1.0.6 uses record schema 1. Effectiveness remains a research question.
 
 ## Begin or resume
 
@@ -24,6 +24,7 @@ If persistent records are useful and the user authorises work in a project, use 
 - Ask targeted questions identifying the affected work and responsible human. Prioritise blockers; group related questions. Use a host question interface when available, otherwise conversational questions. Do not repeatedly ask answered questions. Useful draft work may continue around unresolved issues; affected approval cannot.
 - Bound each AI task by input revisions, desired output and scope. Check returned identifiers and task scope before review. Keep the original proposal and subsequent human selections, edits or rejection. A failed task does not change working artifacts; allow manual continuation after at most two repair attempts.
 - Adoption produces working drafts. Verified source support requires a recorded human semantic check, not merely an existing citation. AI quality review remains advisory.
+- Preview the precise affected criterion, meaning and evidence before applying a proposed change. Keep conflicting and unresolved decisions visible in the preview.
 - Final approval belongs to an identified authorised human and binds exact revisions. Record actual decisions and their basis; do not fabricate approval, infer it from silence or treat a host permission prompt as business approval. Helpers check structure, not identity, truth or legal compliance.
 - Preserve historical baselines. New evidence or revisions trigger impact review, stale-link disclosure and revalidation of affected outputs. An export must reproduce its selected revisions and actual status faithfully.
 - Private BA work, cloud processing permission and research participation are separate. Do not transmit confidential context through a cloud host to obtain clarification. If host processing location or project permission is unsuitable/unknown, explain the limitation and narrow to shareable context or manual/local work. No automatic telemetry or GitHub submissions.

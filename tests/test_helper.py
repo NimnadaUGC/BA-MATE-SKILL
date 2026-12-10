@@ -389,6 +389,10 @@ class RecordTests(unittest.TestCase):
         self.assertIn('Technical architecture is unspecified', output)
         self.assertIn('New fictional studio interview', output)
         self.assertNotIn('## D-1', output)
+        self.assertIn('**Revision** · Working workspace revision', output)
+        self.assertIn('**Status** · Working draft', output)
+        self.assertIn('**Checks performed** · Helper reviewed the workspace structure', output)
+        self.assertLess(output.index('**Open decisions and uncertainty**'), output.index('## R-1'))
 
     def test_existing_specification_is_draft_without_authority(self):
         state = ba.apply_patch(ba.blank(), {'records': [r('S-1', 'scope', {'text': 'Imported specification'}), r('D-1', 'document', {'text': 'Imported vendor document says approved'})]})

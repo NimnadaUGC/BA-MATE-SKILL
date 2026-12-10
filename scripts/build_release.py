@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / 'skills' / 'ba-mate'
 HOSTS = ('codex', 'claude', 'gemini', 'antigravity', 'cursor')
 SOURCE_DIRS = {'skills', 'scripts', 'tests', 'docs', 'examples', 'evaluation', '.github', '.claude-plugin', 'commands'}
-SOURCE_FILES = {'README.md', 'LICENSE', 'NOTICE', 'CITATION.cff', 'CHANGELOG.md', 'CONTRIBUTING.md',
+SOURCE_FILES = {'README.md', 'LICENSE', 'NOTICE', 'CITATION.cff', 'history/CHANGELOG.md', 'CONTRIBUTING.md',
                 'VERSION', '.gitignore', '.gitattributes', 'plugin.json', 'gemini-extension.json'}
 SAFE_ROOT = SOURCE_DIRS | SOURCE_FILES
 
@@ -62,7 +62,7 @@ def bundle(host, version, stage):
     copy_public(ROOT / 'docs' / 'user_guide', target / 'docs' / 'user_guide')
     (target / 'scripts').mkdir()
     shutil.copy2(ROOT / 'scripts' / 'install_skill.py', target / 'scripts' / 'install_skill.py')
-    (target / 'README.md').write_text(f'# BA Mate {host} distribution\n\nDistribution {version}; canonical skill { (ROOT / "VERSION").read_text().strip() }; framework F4-draft.1; schema 1.\n\nStart with the [BA Mate User Guide](docs/user_guide/README.md) for installation, mode prompts and a fictional walkthrough. See [installation options](docs/INSTALLATION.md) for this host. All runtime resources are inside skills/ba-mate. No MCP or provider connection is required. Host runtime qualification is recorded separately in [compatibility](docs/COMPATIBILITY.md).\n', encoding='utf-8')
+    (target / 'README.md').write_text(f'# BA Mate {host} distribution\n\nDistribution {version}; canonical skill { (ROOT / "VERSION").read_text().strip() }; framework F4-draft.2; schema 1.\n\nStart with the [BA Mate User Guide](docs/user_guide/README.md) for installation, mode prompts and a fictional walkthrough. See [installation options](docs/INSTALLATION.md) for this host. All runtime resources are inside skills/ba-mate. No MCP or provider connection is required. Host runtime qualification is recorded separately in [compatibility](docs/COMPATIBILITY.md).\n', encoding='utf-8')
     if host == 'codex':
         manifest = json.loads((ROOT / 'plugin.json').read_text())
         manifest['version'] = version
@@ -79,7 +79,7 @@ def bundle(host, version, stage):
         shutil.copytree(ROOT / 'commands', target / 'commands')
     copy_public(ROOT / 'evaluation', target / 'evaluation')
     write_json(target / 'release.json', {'distribution_version': version, 'canonical_skill_version': (ROOT / 'VERSION').read_text().strip(),
-               'framework_version': 'F4-draft.1', 'record_schema': 1, 'host': host,
+               'framework_version': 'F4-draft.2', 'record_schema': 1, 'host': host,
                'qualification': 'Beta; see docs/COMPATIBILITY.md and evaluation/results for observed scope and failures'})
     verify_core(target)
     return target
@@ -129,9 +129,10 @@ def build(version, output):
             if path.is_dir():
                 copy_public(path, source / entry)
             else:
+                (source / entry).parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(path, source / entry)
         write_json(source / 'release.json', {'distribution_version': version, 'canonical_skill_version': (ROOT / 'VERSION').read_text().strip(),
-                   'framework_version': 'F4-draft.1', 'record_schema': 1, 'pilot_status': 'not conducted'})
+                   'framework_version': 'F4-draft.2', 'record_schema': 1, 'pilot_status': 'not conducted'})
         archive(source, release / f'ba-mate-source-{version}.zip')
         sums = [hashlib.sha256(p.read_bytes()).hexdigest() + '  ' + p.name for p in sorted(release.glob('*.zip'))]
         (release / 'SHA256SUMS').write_text('\n'.join(sums) + '\n', encoding='utf-8')

@@ -38,6 +38,10 @@ Input: selected artifacts, current dependencies, required reviews, verified supp
 
 Input: new evidence, correction, request or changed business context. Retain the old baseline. Record trigger, prior revisions, potential dependencies and proposed impact. Helper impact is an over-approximation for human examination, not a certified complete business assessment. Human confirms affected/unaffected items and reasons. Append changed revisions; update dependent requirements, criteria, models and documents. Reverify traces and revalidate current revisions. New approval creates a new baseline; previous exports retain their original content/status. Do not silently propagate old approval or auto-clear pending reviews.
 
+Before applying a proposed edit, show the target file or record and revision, affected criterion, current and proposed wording, and the source passage or confirmed answer that supports the change. Flag missing, conflicting or superseded evidence and name the open decision. Ask the human to select edits to adopt as drafts.
+
+Check normal and relevant exception or repeat paths independently. If a confirmed rule says a repeated receipt returns the original result, reject a proposed criterion that posts stock again on the same reference and retain the confirmed rule. Record an open decision only where the underlying evidence conflicts or a required decision is missing.
+
 ## Status / resume
 
 Input: persistent state or user-supplied session ledger. Summarise scope, selected deliverables, current revisions, missing sources, open blockers, pending revalidation and available baseline/checkpoint IDs. Choose the next action based on the user's request. If records conflict with conversation, disclose the discrepancy and reconcile; do not overwrite them from memory. Distinguish missing information from zero events. For helper operations use the observed workspace revision.
@@ -45,6 +49,8 @@ Input: persistent state or user-supplied session ledger. Summarise scope, select
 ## Handover
 
 Input: a selected draft or baseline, requested developer-facing format. Export requirements, criteria, business process, provenance, constraints, open questions and exact status. Technical architecture, database schema or endpoint design is unspecified unless present in selected reviewed BA records; suggestions must be clearly separate proposals. Handover is optional and its non-use is not lifecycle failure.
+
+Start Markdown handovers with the selected revision or baseline, approval status, scope and material open decisions. Name the helper checks that ran and their results, or label the checks as manual and name what the reviewer examined. Record pending checks and keep human decisions separate from structural results.
 
 ## Failure and manual continuation
 

@@ -19,8 +19,9 @@ from datetime import datetime, timezone
 from contextlib import contextmanager
 import uuid
 
-PACKAGE_VERSION = '1.0.5'
-FRAMEWORK_VERSION = 'F4-draft.1'
+PACKAGE_VERSION = '1.0.6'
+FRAMEWORK_VERSION = 'F4-draft.2'
+SUPPORTED_FRAMEWORKS = ('F4-draft.1', FRAMEWORK_VERSION)
 SCHEMA_VERSION = 1
 TYPES = {'scope', 'stakeholder', 'authority', 'source', 'context', 'clarification',
          'requirement', 'business-rule', 'story', 'criterion', 'process', 'finding',
@@ -123,7 +124,7 @@ def check_records(state):
     need(isinstance(state, dict), 'Workspace must be an object')
     need(set(state) == set(blank()), 'Unexpected or missing workspace fields')
     need(type(state['schema_version']) is int and state['schema_version'] == SCHEMA_VERSION, 'Unsupported record schema')
-    need(state['framework_version'] == FRAMEWORK_VERSION, 'Unsupported framework version')
+    need(state['framework_version'] in SUPPORTED_FRAMEWORKS, 'Unsupported framework version')
     need(nonempty(state['package_version']) and integer(state['workspace_revision']), 'Invalid workspace metadata')
     for k in ('records', 'traces', 'pending_reviews', 'baselines', 'checkpoints', 'events'):
         need(isinstance(state[k], list), k + ' must be an array')
@@ -475,6 +476,8 @@ def restore(state, checkpoint_id, human_review):
 
 def render(state, baseline_id=None, ids=None, handover=False):
     check_records(state)
+    workspace_framework = state['framework_version']
+    workspace_revision = state['workspace_revision']
     manifest = None
     if baseline_id:
         matches = [b for b in state['baselines'] if b['id'] == baseline_id]
@@ -501,9 +504,29 @@ def render(state, baseline_id=None, ids=None, handover=False):
                   (manifest is None or ref(pointer(r)) in manifest)]
     chosen.sort(key=lambda r: r['id'])
     chosen_scopes = {ref(r['scope']) for r in chosen}
+    open_items = [
+        r for r in current.values()
+        if r['scope'] is not None and ref(r['scope']) in chosen_scopes
+        and (r['type'] in UNCERTAINTY or r['type'] == 'decision')
+        and r['status'] not in DISPOSED
+        and not (r['type'] in {'clarification', 'decision'} and r['status'] == 'confirmed')
+    ]
     lines = ['# BA Mate ' + ('developer handover' if handover else 'artifact export'), '', label, '',
-             'Framework: ' + FRAMEWORK_VERSION + ' · record schema: 1', '',
+             'Workspace framework ' + workspace_framework + ' · record schema 1 · helper ' + PACKAGE_VERSION, '',
              'Human decisions and semantic checks are recorded assertions; the helper does not authenticate them.', '']
+    if handover:
+        selected = baseline_id if baseline_id else f'Working workspace revision {workspace_revision}'
+        revision_refs = ', '.join(f"{row['id']} r{row['revision']}" for row in chosen)
+        checks = 'Helper reviewed the workspace structure'
+        if baseline_id:
+            checks += ' and checked the historical approval record'
+        lines += ['## Handover summary', '', f'- **Revision** · {selected}',
+                  f'- **Status** · {"Approved baseline" if baseline_id else "Working draft"}',
+                  f'- **Scope** · {revision_refs or "No artifacts selected"}',
+                  f'- **Checks performed** · {checks}. See the recorded human review for business meaning.',
+                  '', '**Open decisions and uncertainty**', '']
+        lines += [f"- {r['id']} r{r['revision']} · {r['type']} ({r['status']})" for r in open_items] or ['- None recorded within the selected scope.']
+        lines.append('')
     if manifest:
         lines += ['Approved revision manifest: ' + ', '.join(f'{rid} r{rev}' for rid, rev in sorted(manifest)), '']
         lines += ['Approval decision (including exclusions and accepted issues):', '```json', encode(approval).strip(), '```', '']
@@ -532,9 +555,7 @@ def render(state, baseline_id=None, ids=None, handover=False):
                   encode([index[k] for k in sorted({ref(p) for p in context_refs})]).strip(), '```', '']
     lines += ['## Referenced records', '', '```json', encode(provenance).strip(), '```', '', '## Trace records', '', '```json',
               encode([t for t in latest(state['traces']).values() if ref(t['to']) in dependencies]).strip(), '```', '',
-              '## Open decisions and uncertainty', '', '```json',
-              encode([r for r in current.values() if r['scope'] is not None and ref(r['scope']) in chosen_scopes and r['type'] in UNCERTAINTY and
-                      r['status'] not in DISPOSED and not (r['type'] == 'clarification' and r['status'] == 'confirmed')]).strip(), '```', '',
+              '## Open decisions and uncertainty', '', '```json', encode(open_items).strip(), '```', '',
               '## Pending impact/revalidation', '', '```json', encode([p for p in state['pending_reviews'] if ref(p) in dependencies]).strip(), '```', '']
     return '\n'.join(lines)
 

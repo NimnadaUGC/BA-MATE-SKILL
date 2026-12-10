@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.6 — 10 December 2026 — research v2
+
+- Added criterion-level change previews with supporting passages, open decisions and exception checks.
+- Clarified explicit Codex and Cursor activation and discovery checks.
+- Added handover summaries for helper-assisted and manual work. Schema 1 still supports F4-draft.1 workspaces.
+- Updated new workspaces to F4-draft.2. The v1.0.5 host qualification records retain their original release and fingerprints.
+
 ## 1.0.5 — 24 October 2026 — beta qualification
 
 - Added a separate BA-oriented user guide with installation steps, all mode prompts, a fictional walkthrough, workflow/approval infographics, saving/recovery guidance and public feedback instructions; included it in every host distribution.

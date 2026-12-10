@@ -34,6 +34,15 @@ Prior baseline ID and exact revised scope; change trigger; changed/added/exclude
 
 Trigger and supporting evidence; previous baseline/working manifest; potential impacted IDs; affected/unaffected decisions with rationale/owner; stakeholder impacts; proposed revisions; risks and missing information; required revalidation/approval; history preserved.
 
+Show each proposed edit in the review preview before applying it.
+
+| Target file or record and revision | Affected criterion | Current → proposed wording | Supporting passage or answer | Open or conflicting decision |
+|---|---|---|---|---|
+
 ## Developer handover (optional)
 
 Selected baseline/draft status and revision manifest; requirements/criteria; business process; rules/constraints; traceability; assumptions/open questions; change notes. Technical architecture is unspecified unless expressly present in selected reviewed records. Clearly label technical suggestions as separate proposals.
+
+- **Revision and status.** Give the selected baseline ID or working revision and its draft or approved status.
+- **Scope and open decisions.** List included work and unresolved decisions, or state that none are recorded.
+- **Checks performed.** List actual helper checks and results, or name the manual checks and reviewer. Record material checks still pending.

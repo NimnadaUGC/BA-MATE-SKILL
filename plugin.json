@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ba-mate",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Evidence-grounded, human-governed Business Analysis workflow with local records and optional integrity helpers.",
   "author": {
     "name": "BA Mate research project"

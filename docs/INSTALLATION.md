@@ -6,6 +6,10 @@ Install into a chosen project first. The canonical source is `skills/ba-mate`; c
 
 For a first fictional test, use [the beta quickstart](BETA_QUICKSTART.md). Exact observed qualification and failures are in [COMPATIBILITY.md](COMPATIBILITY.md).
 
+## Activate in Codex or Cursor
+
+Open the project into which you copied the skill and start a fresh chat. In Codex, choose BA Mate in the skill picker or invoke $ba-mate on a supporting surface. In Cursor, choose /ba-mate or attach the skill with @. Look for the installed skill in the picker and confirm its project-local `SKILL.md` was loaded when the host exposes the file read. Record the discovered path and version before starting the fictional task.
+
 ## Direct installation (all five hosts)
 
 From an extracted source or host distribution root:
@@ -32,7 +36,7 @@ Official locations/invocation (checked 24 October 2026): [ChatGPT/Codex skills](
 
 ## Cursor direct bundle
 
-Extract `ba-mate-cursor-1.0.5.zip`. From its root run `python3 scripts/install_skill.py --host cursor --project /path/to/project`. The archive contains the identical canonical skill under `skills/ba-mate`; the installer places it in `.cursor/skills/ba-mate` in the chosen project. Open that project in Cursor and start a fresh chat. Do not install duplicate copies under both `.cursor/skills` and `.agents/skills`.
+Extract `ba-mate-cursor-1.0.6.zip`. From its root run `python3 scripts/install_skill.py --host cursor --project /path/to/project`. The archive contains the identical canonical skill under `skills/ba-mate`; the installer places it in `.cursor/skills/ba-mate` in the chosen project. Open that project in Cursor and start a fresh chat. Do not install duplicate copies under both `.cursor/skills` and `.agents/skills`.
 
 This is a direct skill bundle, not a Cursor marketplace plugin. Cursor's From GitHub Repository plugin import requires its marketplace metadata; use this local-folder beta route for this repository. The ordinary repo download alone does not install the skill. Project-local installation does not enable personal skill sync, change permissions or send project records anywhere. Cloud/remote workers and their project context need separate qualification; no local smoke result qualifies them. See [Cursor's full reference](https://cursor.com/docs/skills).
 

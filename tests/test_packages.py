@@ -150,9 +150,16 @@ class PackageTests(unittest.TestCase):
         # Prevent a future edit from quietly inheriting final-core runtime claims.
         final_codex = [c for c in records['codex']['cases'] if c['attempt'] == 2]
         self.assertEqual({c['case_id'] for c in final_codex}, {'S01','S02','S03','S04','S05'})
-        self.assertTrue(all(c['canonical_skill_sha256'] == digest.hexdigest() for c in final_codex))
+        final_hashes = {c['canonical_skill_sha256'] for c in final_codex}
+        self.assertEqual(len(final_hashes), 1)
+        self.assertRegex(next(iter(final_hashes)), r'^[0-9a-f]{64}$')
+        # Runtime evidence belongs to the recorded release and exact core.
+        if VERSION == records['codex']['package_version']:
+            self.assertEqual(final_hashes, {digest.hexdigest()})
+        else:
+            self.assertNotIn(digest.hexdigest(), final_hashes)
         for record in records.values():
-            self.assertEqual(record['package_version'], VERSION)
+            self.assertEqual(record['package_version'], '1.0.5')
             for case in record['cases']:
                 self.assertTrue(case['task'] and case['prompt'])
                 self.assertIsInstance(case['assistance'], list)

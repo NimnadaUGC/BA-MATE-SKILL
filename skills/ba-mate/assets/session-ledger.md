@@ -1,6 +1,6 @@
 # BA Mate session ledger — manual fallback
 
-Package: 1.0.5 · framework: F4-draft.1 · record schema: 1
+Package 1.0.6 · framework F4-draft.2 · record schema 1
 
 Persistence status: manual ledger; automated integrity checks have not run. Save this ledger locally and supply it when resuming. Blank entries mean unknown, not confirmed. Do not put private ledgers in the skill repository.
 
@@ -25,6 +25,8 @@ Reviewed passages/provenance; extraction/relevance status; included, omitted and
 ## Proposal and adoption history
 
 Original response and input manifest; edited response separately; selected/rejected items; human adoption/rationale; resulting draft refs. Preserve rejected/failed output rather than rewriting it as a corrected original.
+
+Before adopting a change, record the target file or revision, criterion, current and proposed wording, supporting passage or answer, and unresolved conflicts. In a handover, show the selected revision, approval status and open decisions up front. Label the review as manual and list the checks that ran.
 
 ## Trace review
 

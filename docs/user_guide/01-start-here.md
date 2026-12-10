@@ -10,7 +10,7 @@ Create a separate folder for your fictional BA project, for example `pottery-boo
 
 ## The simplest installation: copy one folder
 
-1. Open the [BA-MATE-SKILL repository](https://github.com/NimnadaUGC/BA-MATE-SKILL). Select the branch or published package you intend to test, then download and extract it. For this guide, check that its `VERSION` file says `1.0.5`. A downloaded development branch can change; record its commit if available.
+1. Open the [BA-MATE-SKILL repository](https://github.com/NimnadaUGC/BA-MATE-SKILL). Select the branch or published package you intend to test, then download and extract it. For this guide, check that its `VERSION` file says `1.0.6`. A downloaded development branch can change; record its commit if available.
 2. Inside the download, find `skills/ba-mate`. Copy the **whole `ba-mate` folder**, including its subfolders.
 3. Place it inside your fictional project using the appropriate path below. Create the parent folders if needed. If a `ba-mate` folder already exists, save and inspect that installation before replacing it.
 
