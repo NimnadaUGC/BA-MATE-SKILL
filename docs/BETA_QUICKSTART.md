@@ -1,12 +1,12 @@
-# Try BA Mate v1.0.6 beta
+# Try BA Mate v1.0.7 beta
 
 Prefer a guided introduction? Open the [BA Mate User Guide](user_guide/README.md) for illustrated explanations, copyable prompts and a fictional BA journey.
 
-Use a new fictional project first. This is a beta implementation of F4-draft.2; host qualification is limited to the observations in [COMPATIBILITY.md](COMPATIBILITY.md). Installation does not establish research effectiveness.
+Use a new fictional project first. This is a beta implementation of F4-draft.3; host qualification is limited to the observations in [COMPATIBILITY.md](COMPATIBILITY.md). Installation does not establish research effectiveness.
 
 ## Install in a project
 
-Open a new fictional project in Codex or Cursor. After installing the skill, explicitly select BA Mate and verify that the project-local skill is visible. Download and extract the v1.0.6 source or host archive, then run the installer from its root:
+Open a new fictional project in Codex or Cursor. After installing the skill, explicitly select BA Mate and verify that the project-local skill is visible. Download and extract the v1.0.7 source or host archive, then run the installer from its root:
 
 ```sh
 python3 scripts/install_skill.py --host cursor --project /absolute/path/to/your-fictional-project

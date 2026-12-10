@@ -19,9 +19,9 @@ from datetime import datetime, timezone
 from contextlib import contextmanager
 import uuid
 
-PACKAGE_VERSION = '1.0.6'
-FRAMEWORK_VERSION = 'F4-draft.2'
-SUPPORTED_FRAMEWORKS = ('F4-draft.1', FRAMEWORK_VERSION)
+PACKAGE_VERSION = '1.0.7'
+FRAMEWORK_VERSION = 'F4-draft.3'
+SUPPORTED_FRAMEWORKS = ('F4-draft.1', 'F4-draft.2', FRAMEWORK_VERSION)
 SCHEMA_VERSION = 1
 TYPES = {'scope', 'stakeholder', 'authority', 'source', 'context', 'clarification',
          'requirement', 'business-rule', 'story', 'criterion', 'process', 'finding',

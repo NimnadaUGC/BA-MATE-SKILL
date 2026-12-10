@@ -4,6 +4,6 @@ title: "BA-MATE-SKILL: Evidence-grounded, human-governed Business Analysis workf
 type: software
 authors:
   - name: "BA Mate research project"
-version: "1.0.6"
+version: "1.0.7"
 license: Apache-2.0
-abstract: "Portable implementation of the proposed F4-draft.2 Business Analysis framework with human clarification, review, approval records and controlled change. Package version does not assert empirical effectiveness."
+abstract: "Portable implementation of the proposed F4-draft.3 Business Analysis framework with human clarification, review, approval records and controlled change. Package version does not assert empirical effectiveness."

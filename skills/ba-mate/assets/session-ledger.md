@@ -1,6 +1,6 @@
 # BA Mate session ledger — manual fallback
 
-Package 1.0.6 · framework F4-draft.2 · record schema 1
+Package 1.0.7 · framework F4-draft.3 · record schema 1
 
 Persistence status: manual ledger; automated integrity checks have not run. Save this ledger locally and supply it when resuming. Blank entries mean unknown, not confirmed. Do not put private ledgers in the skill repository.
 

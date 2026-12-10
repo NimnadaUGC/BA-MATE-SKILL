@@ -5,7 +5,7 @@ description: "Support Business Analysis from stakeholder evidence through clarif
 
 # BA Mate
 
-Apply the evidence-grounded, human-governed BA framework **F4-draft.2**. Package 1.0.6 uses record schema 1. Effectiveness remains a research question.
+Apply the evidence-grounded, human-governed BA framework **F4-draft.3**. Package 1.0.7 uses record schema 1. Effectiveness remains a research question.
 
 ## Begin or resume
 

@@ -134,10 +134,14 @@ class PackageTests(unittest.TestCase):
             installer.destination_for('unknown', 'user')
 
     def test_schema_one_workspace_from_previous_package_still_loads(self):
-        state = rehearsal.ba.blank()
-        state['package_version'] = '1.0.0'
-        rehearsal.ba.check_records(state)
-        self.assertEqual(state['package_version'], '1.0.0')
+        for version, framework in [('1.0.0', 'F4-draft.1'), ('1.0.6', 'F4-draft.2')]:
+            with self.subTest(framework=framework):
+                state = rehearsal.ba.blank()
+                state.update(package_version=version, framework_version=framework)
+                rehearsal.ba.check_records(state)
+                self.assertEqual(state['package_version'], version)
+                self.assertEqual(state['framework_version'], framework)
+                self.assertIn('Workspace framework ' + framework, rehearsal.ba.render(state))
         self.assertEqual(rehearsal.ba.PACKAGE_VERSION, VERSION)
 
     def test_recorded_runtime_evidence_identifies_tested_core_and_failures(self):

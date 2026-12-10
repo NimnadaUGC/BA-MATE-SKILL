@@ -36,7 +36,7 @@ Trigger and supporting evidence; previous baseline/working manifest; potential i
 
 Show each proposed edit in the review preview before applying it.
 
-| Target file or record and revision | Affected criterion | Current → proposed wording | Supporting passage or answer | Open or conflicting decision |
+| Target file or record and revision | Affected criterion | Current → proposed wording, including the actor-facing outcome | Supporting passages or answers for the state and outcome | Open or conflicting decision |
 |---|---|---|---|---|
 
 ## Developer handover (optional)

@@ -8,7 +8,7 @@ Check clarity (actors/meaning), completeness (supported needs and open issues), 
 
 For each substantive commitment, ask: does the cited passage/confirmed decision support the actor, permission, behaviour, quantity, unit, exception and scope? An existing ID is not proof. A citation that contradicts its source remains proposed or is rejected. No numerical threshold is justified merely because a model chose a plausible default.
 
-Criteria must describe observable behaviour and boundary/exception cases as appropriate. Separate business meaning from Mermaid syntax. Check document sections against the selected artifact revisions. Newly generated commitments require support and review, including commitments introduced by summaries or exports.
+Criteria must describe observable behaviour and boundary/exception cases as appropriate. For changed decision branches, check that the proposed criterion states the action, resulting state and confirmed actor-facing outcome, with each outcome tied to its supporting answer or passage. Check applicable audit requirements and keep replay outcomes distinct from a new action. Separate business meaning from Mermaid syntax. Check document sections against the selected artifact revisions. Newly generated commitments require support and review, including commitments introduced by summaries or exports.
 
 Record findings with affected references, severity, evidence and owner. Preserve false alarms and human disposition. Review/edit/select/reject proposals explicitly; only selected revisions enter drafts. Do not claim that another AI task or a deterministic validator independently validated business fitness.
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.7 — 10 December 2026 — research v3
+
+- Added actor-facing outcomes and their supporting answers to revised decision criteria.
+- Retained repeat-action checks and schema-1 compatibility with F4-draft.1 and F4-draft.2 workspaces.
+- New workspaces record F4-draft.3.
+
 ## 1.0.6 — 10 December 2026 — research v2
 
 - Added criterion-level change previews with supporting passages, open decisions and exception checks.

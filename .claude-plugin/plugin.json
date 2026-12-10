@@ -1,6 +1,6 @@
 {
   "name": "ba-mate",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Evidence-grounded, human-governed Business Analysis workflow with local records and optional integrity helpers.",
   "author": {
     "name": "BA Mate research project"

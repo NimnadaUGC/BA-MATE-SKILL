@@ -1,6 +1,6 @@
 # Compatibility and capability limits
 
-The historical host results below describe v1.0.5. Release 1.0.6 needs its own observed activation and behaviour records before those claims can be repeated for it.
+The historical host results below describe v1.0.5. Research releases 1.0.6 and 1.0.7 use their own focused implementation checks. The v1.0.5 table describes the earlier host and case coverage.
 
 Checked 24 October 2026. Installation targets and behavioural qualification are separate. **Documented** means the vendor describes the skills mechanism; **structurally checked** means isolated installation/resources/helpers passed; **observed** means a stated task actually ran. Neither documentation nor a successful folder copy proves model behaviour.
 

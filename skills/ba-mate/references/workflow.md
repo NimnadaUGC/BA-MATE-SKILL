@@ -38,9 +38,11 @@ Input: selected artifacts, current dependencies, required reviews, verified supp
 
 Input: new evidence, correction, request or changed business context. Retain the old baseline. Record trigger, prior revisions, potential dependencies and proposed impact. Helper impact is an over-approximation for human examination, not a certified complete business assessment. Human confirms affected/unaffected items and reasons. Append changed revisions; update dependent requirements, criteria, models and documents. Reverify traces and revalidate current revisions. New approval creates a new baseline; previous exports retain their original content/status. Do not silently propagate old approval or auto-clear pending reviews.
 
-Before applying a proposed edit, show the target file or record and revision, affected criterion, current and proposed wording, and the source passage or confirmed answer that supports the change. Flag missing, conflicting or superseded evidence and name the open decision. Ask the human to select edits to adopt as drafts.
+Before applying a proposed edit, show the target file or record and revision, affected criterion, current and proposed wording, and the source passage or confirmed answer that supports the change. For each changed decision branch, show the action, resulting state and what the affected actor can see or do. Put the confirmed actor-facing outcome in the proposed criterion itself and cite the exact supporting answer beside that criterion. A mention elsewhere in the preview or handover does not cover the criterion. Flag missing, conflicting or superseded evidence and name the open decision. Ask the human to select edits to adopt as drafts.
 
 Check normal and relevant exception or repeat paths independently. If a confirmed rule says a repeated receipt returns the original result, reject a proposed criterion that posts stock again on the same reference and retain the confirmed rule. Record an open decision only where the underlying evidence conflicts or a required decision is missing.
+
+For a rejected shortage, one confirmed answer may establish that the shortage remains outstanding and the transfer stays Open for later delivery. A second answer may establish that the destination branch can see the rejection and resulting Open status. Put both outcomes in the revised criterion and cite both answers. Keep same-reference replay separate and retain its original result and unchanged stock, outstanding quantities and receipt history when those effects are confirmed.
 
 ## Status / resume
 
